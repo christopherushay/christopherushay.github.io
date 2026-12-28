@@ -114,6 +114,10 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 }
 .entry:first-child { border-top: 1px solid var(--rule); }
 
+.entry.no-year {
+  grid-template-columns: 1fr;
+}
+
 .e-year { color: var(--mid); font-size: 12px; padding-top: 0.15rem; }
 .e-title {
   font-family: 'Bodoni Moda', serif;
