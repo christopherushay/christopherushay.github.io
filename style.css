@@ -68,7 +68,7 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
   font-size: 11px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--mid);
+  color: var(--ink);
   margin-bottom: 1.2rem;
 }
 
