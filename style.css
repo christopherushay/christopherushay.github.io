@@ -128,7 +128,7 @@ hr { border: none; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
   margin-bottom: 0.15rem;
 }
 .e-title em { font-style: italic; }
-.e-sub  { font-size: 12px; color: var(--mid); line-height: 1.55; }
+.e-sub  { font-size: 14px; color: var(--mid); line-height: 1.55; }
 .e-tag  { font-size: 11px; color: var(--mid); font-style: italic; }
 
 /* ── IMAGE BLOCK ── */
